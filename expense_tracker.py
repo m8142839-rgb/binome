@@ -35,7 +35,7 @@ def show_average():
 
 def main():
     while True:
-        print("\n===== SUIVI DES DEPENSES =====")
+        print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
         print("1. Ajouter une depense")
         print("2. Afficher les depenses")
         print("3. Afficher le total")
@@ -56,6 +56,8 @@ def main():
         elif choice == "6":
             delete_expense()
 
+        elif choice == "7":
+            show_average()
         else:
             print("Choix invalide.")
 
