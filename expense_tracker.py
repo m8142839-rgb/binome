@@ -52,8 +52,11 @@ def main():
             print("Au revoir !")
             break
         elif choice == "5":
-            delete_expense()
+            show_average()
         elif choice == "6":
+            delete_expense()
+
+        elif choice == "7":
             show_average()
         else:
             print("Choix invalide.")
